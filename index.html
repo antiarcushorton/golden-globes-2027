@@ -1,0 +1,637 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2685.7">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
+  </style>
+</head>
+<body>
+<p class="p1"><br></p>
+<p class="p2">&lt;!DOCTYPE html&gt;</p>
+<p class="p2">&lt;html lang="en"&gt;</p>
+<p class="p2">&lt;head&gt;</p>
+<p class="p2">&lt;meta charset="UTF-8"&gt;</p>
+<p class="p2">&lt;meta name="viewport" content="width=device-width, initial-scale=1"&gt;</p>
+<p class="p2">&lt;meta name="theme-color" content="#faf9f6"&gt;</p>
+<p class="p2">&lt;title&gt;Golden Globes 2027 | Predictions&lt;/title&gt;</p>
+<p class="p1"><br></p>
+<p class="p2">&lt;script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.2/jspdf.umd.min.js"&gt;&lt;/script&gt;</p>
+<p class="p1"><br></p>
+<p class="p2">&lt;style&gt;</p>
+<p class="p2">:root {</p>
+<p class="p2"><span class="Apple-converted-space">  </span>--gold: #ad8b48;</p>
+<p class="p2"><span class="Apple-converted-space">  </span>--ink: #292923;</p>
+<p class="p2"><span class="Apple-converted-space">  </span>--muted: #77766f;</p>
+<p class="p2"><span class="Apple-converted-space">  </span>--paper: #faf9f6;</p>
+<p class="p2"><span class="Apple-converted-space">  </span>--white: #ffffff;</p>
+<p class="p2"><span class="Apple-converted-space">  </span>--line: #e9e6de;</p>
+<p class="p2"><span class="Apple-converted-space">  </span>--soft: #f3f0e9;</p>
+<p class="p2">}</p>
+<p class="p1"><br></p>
+<p class="p2">* { box-sizing: border-box; }</p>
+<p class="p1"><br></p>
+<p class="p2">body {</p>
+<p class="p2"><span class="Apple-converted-space">  </span>margin: 0;</p>
+<p class="p2"><span class="Apple-converted-space">  </span>background: var(--paper);</p>
+<p class="p2"><span class="Apple-converted-space">  </span>color: var(--ink);</p>
+<p class="p2"><span class="Apple-converted-space">  </span>font-family: Arial, Helvetica, sans-serif;</p>
+<p class="p2"><span class="Apple-converted-space">  </span>line-height: 1.5;</p>
+<p class="p2">}</p>
+<p class="p1"><br></p>
+<p class="p2">header {</p>
+<p class="p2"><span class="Apple-converted-space">  </span>text-align: center;</p>
+<p class="p2"><span class="Apple-converted-space">  </span>padding: 48px 20px 35px;</p>
+<p class="p2"><span class="Apple-converted-space">  </span>background: white;</p>
+<p class="p2"><span class="Apple-converted-space">  </span>border-bottom: 1px solid var(--line);</p>
+<p class="p2">}</p>
+<p class="p1"><br></p>
+<p class="p2">.eyebrow {</p>
+<p class="p2"><span class="Apple-converted-space">  </span>color: var(--gold);</p>
+<p class="p2"><span class="Apple-converted-space">  </span>font-size: 11px;</p>
+<p class="p2"><span class="Apple-converted-space">  </span>letter-spacing: 3px;</p>
+<p class="p2"><span class="Apple-converted-space">  </span>font-weight: bold;</p>
+<p class="p2">}</p>
+<p class="p1"><br></p>
+<p class="p2">h1 {</p>
+<p class="p2"><span class="Apple-converted-space">  </span>font-family: Georgia, serif;</p>
+<p class="p2"><span class="Apple-converted-space">  </span>font-size: clamp(32px, 6vw, 48px);</p>
+<p class="p2"><span class="Apple-converted-space">  </span>font-weight: normal;</p>
+<p class="p2"><span class="Apple-converted-space">  </span>margin: 12px 0 5px;</p>
+<p class="p2">}</p>
+<p class="p1"><br></p>
+<p class="p2">.subtitle {</p>
+<p class="p2"><span class="Apple-converted-space">  </span>color: var(--muted);</p>
+<p class="p2"><span class="Apple-converted-space">  </span>font-size: 14px;</p>
+<p class="p2">}</p>
+<p class="p1"><br></p>
+<p class="p2">main {</p>
+<p class="p2"><span class="Apple-converted-space">  </span>width: min(900px, calc(100% - 32px));</p>
+<p class="p2"><span class="Apple-converted-space">  </span>margin: 30px auto 70px;</p>
+<p class="p2">}</p>
+<p class="p1"><br></p>
+<p class="p2">.intro {</p>
+<p class="p2"><span class="Apple-converted-space">  </span>text-align: center;</p>
+<p class="p2"><span class="Apple-converted-space">  </span>margin-bottom: 25px;</p>
+<p class="p2">}</p>
+<p class="p1"><br></p>
+<p class="p2">.intro p {</p>
+<p class="p2"><span class="Apple-converted-space">  </span>color: var(--muted);</p>
+<p class="p2"><span class="Apple-converted-space">  </span>font-size: 14px;</p>
+<p class="p2">}</p>
+<p class="p1"><br></p>
+<p class="p2">.progress-wrap {</p>
+<p class="p2"><span class="Apple-converted-space">  </span>background: #e9e6de;</p>
+<p class="p2"><span class="Apple-converted-space">  </span>height: 5px;</p>
+<p class="p2"><span class="Apple-converted-space">  </span>border-radius: 10px;</p>
+<p class="p2"><span class="Apple-converted-space">  </span>margin: 18px 0 8px;</p>
+<p class="p2"><span class="Apple-converted-space">  </span>overflow: hidden;</p>
+<p class="p2">}</p>
+<p class="p1"><br></p>
+<p class="p2">#progress {</p>
+<p class="p2"><span class="Apple-converted-space">  </span>height: 100%;</p>
+<p class="p2"><span class="Apple-converted-space">  </span>background: var(--gold);</p>
+<p class="p2"><span class="Apple-converted-space">  </span>width: 0%;</p>
+<p class="p2"><span class="Apple-converted-space">  </span>transition: width .2s;</p>
+<p class="p2">}</p>
+<p class="p1"><br></p>
+<p class="p2">#progressText {</p>
+<p class="p2"><span class="Apple-converted-space">  </span>text-align: right;</p>
+<p class="p2"><span class="Apple-converted-space">  </span>color: var(--muted);</p>
+<p class="p2"><span class="Apple-converted-space">  </span>font-size: 12px;</p>
+<p class="p2">}</p>
+<p class="p1"><br></p>
+<p class="p2">.name-card, .category, .download-card {</p>
+<p class="p2"><span class="Apple-converted-space">  </span>background: white;</p>
+<p class="p2"><span class="Apple-converted-space">  </span>border: 1px solid var(--line);</p>
+<p class="p2"><span class="Apple-converted-space">  </span>border-radius: 10px;</p>
+<p class="p2"><span class="Apple-converted-space">  </span>padding: 23px;</p>
+<p class="p2"><span class="Apple-converted-space">  </span>margin-bottom: 16px;</p>
+<p class="p2">}</p>
+<p class="p1"><br></p>
+<p class="p2">.name-card label {</p>
+<p class="p2"><span class="Apple-converted-space">  </span>display: block;</p>
+<p class="p2"><span class="Apple-converted-space">  </span>font-size: 13px;</p>
+<p class="p2"><span class="Apple-converted-space">  </span>font-weight: bold;</p>
+<p class="p2"><span class="Apple-converted-space">  </span>margin-bottom: 8px;</p>
+<p class="p2">}</p>
+<p class="p1"><br></p>
+<p class="p2">input[type="text"] {</p>
+<p class="p2"><span class="Apple-converted-space">  </span>width: 100%;</p>
+<p class="p2"><span class="Apple-converted-space">  </span>max-width: 400px;</p>
+<p class="p2"><span class="Apple-converted-space">  </span>border: 1px solid var(--line);</p>
+<p class="p2"><span class="Apple-converted-space">  </span>border-radius: 6px;</p>
+<p class="p2"><span class="Apple-converted-space">  </span>padding: 12px;</p>
+<p class="p2"><span class="Apple-converted-space">  </span>font: inherit;</p>
+<p class="p2"><span class="Apple-converted-space">  </span>font-size: 14px;</p>
+<p class="p2">}</p>
+<p class="p1"><br></p>
+<p class="p2">.section-heading {</p>
+<p class="p2"><span class="Apple-converted-space">  </span>font-family: Georgia, serif;</p>
+<p class="p2"><span class="Apple-converted-space">  </span>font-size: 24px;</p>
+<p class="p2"><span class="Apple-converted-space">  </span>font-weight: normal;</p>
+<p class="p2"><span class="Apple-converted-space">  </span>margin: 36px 0 14px;</p>
+<p class="p2">}</p>
+<p class="p1"><br></p>
+<p class="p2">.category h3 {</p>
+<p class="p2"><span class="Apple-converted-space">  </span>font-family: Georgia, serif;</p>
+<p class="p2"><span class="Apple-converted-space">  </span>font-weight: normal;</p>
+<p class="p2"><span class="Apple-converted-space">  </span>font-size: 19px;</p>
+<p class="p2"><span class="Apple-converted-space">  </span>margin: 0 0 16px;</p>
+<p class="p2">}</p>
+<p class="p1"><br></p>
+<p class="p2">.category-number {</p>
+<p class="p2"><span class="Apple-converted-space">  </span>color: var(--gold);</p>
+<p class="p2"><span class="Apple-converted-space">  </span>font-family: Arial, sans-serif;</p>
+<p class="p2"><span class="Apple-converted-space">  </span>font-size: 10px;</p>
+<p class="p2"><span class="Apple-converted-space">  </span>letter-spacing: 2px;</p>
+<p class="p2"><span class="Apple-converted-space">  </span>display: block;</p>
+<p class="p2"><span class="Apple-converted-space">  </span>margin-bottom: 7px;</p>
+<p class="p2">}</p>
+<p class="p1"><br></p>
+<p class="p2">.nominee {</p>
+<p class="p2"><span class="Apple-converted-space">  </span>display: flex;</p>
+<p class="p2"><span class="Apple-converted-space">  </span>align-items: center;</p>
+<p class="p2"><span class="Apple-converted-space">  </span>gap: 11px;</p>
+<p class="p2"><span class="Apple-converted-space">  </span>padding: 11px 10px;</p>
+<p class="p2"><span class="Apple-converted-space">  </span>margin: 0 -10px;</p>
+<p class="p2"><span class="Apple-converted-space">  </span>border-radius: 6px;</p>
+<p class="p2"><span class="Apple-converted-space">  </span>cursor: pointer;</p>
+<p class="p2"><span class="Apple-converted-space">  </span>font-size: 14px;</p>
+<p class="p2"><span class="Apple-converted-space">  </span>transition: background .15s;</p>
+<p class="p2">}</p>
+<p class="p1"><br></p>
+<p class="p2">.nominee:hover {</p>
+<p class="p2"><span class="Apple-converted-space">  </span>background: var(--soft);</p>
+<p class="p2">}</p>
+<p class="p1"><br></p>
+<p class="p2">.nominee:has(input:checked) {</p>
+<p class="p2"><span class="Apple-converted-space">  </span>background: #f7f2e7;</p>
+<p class="p2">}</p>
+<p class="p1"><br></p>
+<p class="p2">.nominee input {</p>
+<p class="p2"><span class="Apple-converted-space">  </span>accent-color: var(--gold);</p>
+<p class="p2"><span class="Apple-converted-space">  </span>width: 16px;</p>
+<p class="p2"><span class="Apple-converted-space">  </span>height: 16px;</p>
+<p class="p2"><span class="Apple-converted-space">  </span>flex-shrink: 0;</p>
+<p class="p2">}</p>
+<p class="p1"><br></p>
+<p class="p2">.download-card {</p>
+<p class="p2"><span class="Apple-converted-space">  </span>text-align: center;</p>
+<p class="p2"><span class="Apple-converted-space">  </span>padding: 32px 20px;</p>
+<p class="p2"><span class="Apple-converted-space">  </span>margin-top: 30px;</p>
+<p class="p2">}</p>
+<p class="p1"><br></p>
+<p class="p2">.download-card h2 {</p>
+<p class="p2"><span class="Apple-converted-space">  </span>font-family: Georgia, serif;</p>
+<p class="p2"><span class="Apple-converted-space">  </span>font-weight: normal;</p>
+<p class="p2"><span class="Apple-converted-space">  </span>font-size: 25px;</p>
+<p class="p2">}</p>
+<p class="p1"><br></p>
+<p class="p2">.download-card p {</p>
+<p class="p2"><span class="Apple-converted-space">  </span>color: var(--muted);</p>
+<p class="p2"><span class="Apple-converted-space">  </span>font-size: 13px;</p>
+<p class="p2">}</p>
+<p class="p1"><br></p>
+<p class="p2">button {</p>
+<p class="p2"><span class="Apple-converted-space">  </span>border: 0;</p>
+<p class="p2"><span class="Apple-converted-space">  </span>background: var(--gold);</p>
+<p class="p2"><span class="Apple-converted-space">  </span>color: white;</p>
+<p class="p2"><span class="Apple-converted-space">  </span>padding: 14px 27px;</p>
+<p class="p2"><span class="Apple-converted-space">  </span>border-radius: 6px;</p>
+<p class="p2"><span class="Apple-converted-space">  </span>font-size: 14px;</p>
+<p class="p2"><span class="Apple-converted-space">  </span>font-weight: bold;</p>
+<p class="p2"><span class="Apple-converted-space">  </span>cursor: pointer;</p>
+<p class="p2"><span class="Apple-converted-space">  </span>margin-top: 12px;</p>
+<p class="p2">}</p>
+<p class="p1"><br></p>
+<p class="p2">button:hover {</p>
+<p class="p2"><span class="Apple-converted-space">  </span>background: #92743c;</p>
+<p class="p2">}</p>
+<p class="p1"><br></p>
+<p class="p2">button:focus-visible, input:focus-visible {</p>
+<p class="p2"><span class="Apple-converted-space">  </span>outline: 2px solid var(--gold);</p>
+<p class="p2"><span class="Apple-converted-space">  </span>outline-offset: 3px;</p>
+<p class="p2">}</p>
+<p class="p1"><br></p>
+<p class="p2">#message {</p>
+<p class="p2"><span class="Apple-converted-space">  </span>color: #5e704e;</p>
+<p class="p2"><span class="Apple-converted-space">  </span>font-size: 13px;</p>
+<p class="p2"><span class="Apple-converted-space">  </span>margin-top: 12px;</p>
+<p class="p2"><span class="Apple-converted-space">  </span>min-height: 20px;</p>
+<p class="p2">}</p>
+<p class="p1"><br></p>
+<p class="p2">footer {</p>
+<p class="p2"><span class="Apple-converted-space">  </span>text-align: center;</p>
+<p class="p2"><span class="Apple-converted-space">  </span>color: var(--muted);</p>
+<p class="p2"><span class="Apple-converted-space">  </span>font-size: 11px;</p>
+<p class="p2"><span class="Apple-converted-space">  </span>padding: 25px;</p>
+<p class="p2">}</p>
+<p class="p1"><br></p>
+<p class="p2">@media(max-width:600px) {</p>
+<p class="p2"><span class="Apple-converted-space">  </span>header { padding: 36px 15px 28px; }</p>
+<p class="p2"><span class="Apple-converted-space">  </span>.category, .name-card { padding: 18px; }</p>
+<p class="p2"><span class="Apple-converted-space">  </span>.section-heading { font-size: 21px; }</p>
+<p class="p2">}</p>
+<p class="p2">&lt;/style&gt;</p>
+<p class="p2">&lt;/head&gt;</p>
+<p class="p1"><br></p>
+<p class="p2">&lt;body&gt;</p>
+<p class="p1"><br></p>
+<p class="p2">&lt;header&gt;</p>
+<p class="p2"><span class="Apple-converted-space">  </span>&lt;div class="eyebrow"&gt;THE 84TH ANNUAL AWARDS&lt;/div&gt;</p>
+<p class="p2"><span class="Apple-converted-space">  </span>&lt;h1&gt;Golden Globes 2027&lt;/h1&gt;</p>
+<p class="p2"><span class="Apple-converted-space">  </span>&lt;div class="subtitle"&gt;The Movie Predictions Ballot&lt;/div&gt;</p>
+<p class="p2">&lt;/header&gt;</p>
+<p class="p1"><br></p>
+<p class="p2">&lt;main&gt;</p>
+<p class="p2"><span class="Apple-converted-space">  </span>&lt;div class="intro"&gt;</p>
+<p class="p2"><span class="Apple-converted-space">    </span>&lt;p&gt;Choose your picks for this year's Golden Globe Awards.&lt;br&gt;</p>
+<p class="p2"><span class="Apple-converted-space">    </span>Select one nominee in each category, then download your ballot.&lt;/p&gt;</p>
+<p class="p2"><span class="Apple-converted-space">    </span>&lt;div class="progress-wrap"&gt;&lt;div id="progress"&gt;&lt;/div&gt;&lt;/div&gt;</p>
+<p class="p2"><span class="Apple-converted-space">    </span>&lt;div id="progressText"&gt;0 of 15 categories completed&lt;/div&gt;</p>
+<p class="p2"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p1"><br></p>
+<p class="p2"><span class="Apple-converted-space">  </span>&lt;div class="name-card"&gt;</p>
+<p class="p2"><span class="Apple-converted-space">    </span>&lt;label for="participant"&gt;Your name (optional)&lt;/label&gt;</p>
+<p class="p2"><span class="Apple-converted-space">    </span>&lt;input type="text" id="participant" placeholder="Enter your name"&gt;</p>
+<p class="p2"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p1"><br></p>
+<p class="p2"><span class="Apple-converted-space">  </span>&lt;div id="ballot"&gt;&lt;/div&gt;</p>
+<p class="p1"><br></p>
+<p class="p2"><span class="Apple-converted-space">  </span>&lt;div class="download-card"&gt;</p>
+<p class="p2"><span class="Apple-converted-space">    </span>&lt;h2&gt;Your predictions, beautifully printed.&lt;/h2&gt;</p>
+<p class="p2"><span class="Apple-converted-space">    </span>&lt;p&gt;Download your personal Golden Globes 2027 prediction sheet as a PDF.&lt;/p&gt;</p>
+<p class="p2"><span class="Apple-converted-space">    </span>&lt;button id="downloadButton" type="button"&gt;Download My Predictions PDF&lt;/button&gt;</p>
+<p class="p2"><span class="Apple-converted-space">    </span>&lt;div id="message" role="status" aria-live="polite"&gt;&lt;/div&gt;</p>
+<p class="p2"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p2">&lt;/main&gt;</p>
+<p class="p1"><br></p>
+<p class="p2">&lt;footer&gt;</p>
+<p class="p2"><span class="Apple-converted-space">  </span>Golden Globes 2027 Movie Predictions · January 10, 2027</p>
+<p class="p2"><span class="Apple-converted-space">  </span>&lt;br&gt;Independent fan-made prediction ballot. Not affiliated with the Golden Globes.</p>
+<p class="p2">&lt;/footer&gt;</p>
+<p class="p1"><br></p>
+<p class="p2">&lt;script&gt;</p>
+<p class="p2">const categories = [</p>
+<p class="p2">{</p>
+<p class="p2"><span class="Apple-converted-space"> </span>title: "Best Motion Picture – Drama",</p>
+<p class="p2"><span class="Apple-converted-space"> </span>nominees: [</p>
+<p class="p2"><span class="Apple-converted-space"> </span>"All of a Sudden", "Club Kid", "Fjord",</p>
+<p class="p2"><span class="Apple-converted-space"> </span>"La Bola Negra", "The Odyssey", "Possible Love"</p>
+<p class="p2"><span class="Apple-converted-space"> </span>]</p>
+<p class="p2">},</p>
+<p class="p2">{</p>
+<p class="p2"><span class="Apple-converted-space"> </span>title: "Best Motion Picture – Musical or Comedy",</p>
+<p class="p2"><span class="Apple-converted-space"> </span>nominees: [</p>
+<p class="p2"><span class="Apple-converted-space"> </span>"The Debut", "I Play Rocky", "The Invite",</p>
+<p class="p2"><span class="Apple-converted-space"> </span>"Obsession", "Project Hail Mary", "Wild Horse Nine"</p>
+<p class="p2"><span class="Apple-converted-space"> </span>]</p>
+<p class="p2">},</p>
+<p class="p2">{</p>
+<p class="p2"><span class="Apple-converted-space"> </span>title: "Best Motion Picture – Animated",</p>
+<p class="p2"><span class="Apple-converted-space"> </span>nominees: [</p>
+<p class="p2"><span class="Apple-converted-space"> </span>"Coyote vs. Acme", "Iron Boy", "Ray Gunn",</p>
+<p class="p2"><span class="Apple-converted-space"> </span>"Tangles", "Toy Story 5", "Wildwood"</p>
+<p class="p2"><span class="Apple-converted-space"> </span>]</p>
+<p class="p2">},</p>
+<p class="p2">{</p>
+<p class="p2"><span class="Apple-converted-space"> </span>title: "Cinematic and Box Office Achievement",</p>
+<p class="p2"><span class="Apple-converted-space"> </span>nominees: [</p>
+<p class="p2"><span class="Apple-converted-space"> </span>"Backrooms", "Godzilla Minus Zero", "Michael",</p>
+<p class="p2"><span class="Apple-converted-space"> </span>"Obsession", "The Odyssey", "Spider-Man: Brand New Day",</p>
+<p class="p2"><span class="Apple-converted-space"> </span>"Toy Story 5", "You Can See Everything"</p>
+<p class="p2"><span class="Apple-converted-space"> </span>]</p>
+<p class="p2">},</p>
+<p class="p2">{</p>
+<p class="p2"><span class="Apple-converted-space"> </span>title: "Best Motion Picture – Non-English Language",</p>
+<p class="p2"><span class="Apple-converted-space"> </span>nominees: [</p>
+<p class="p2"><span class="Apple-converted-space"> </span>"All of a Sudden (France)", "Fatherland (Poland)",</p>
+<p class="p2"><span class="Apple-converted-space"> </span>"Fjord (France/Norway/Romania)", "La Bola Negra (Spain)",</p>
+<p class="p2"><span class="Apple-converted-space"> </span>"Minotaur (France)", "Possible Love (South Korea)"</p>
+<p class="p2"><span class="Apple-converted-space"> </span>]</p>
+<p class="p2">},</p>
+<p class="p2">{</p>
+<p class="p2"><span class="Apple-converted-space"> </span>title: "Best Female Actor in a Motion Picture – Drama",</p>
+<p class="p2"><span class="Apple-converted-space"> </span>nominees: [</p>
+<p class="p2"><span class="Apple-converted-space"> </span>"Emily Blunt – Disclosure Day",</p>
+<p class="p2"><span class="Apple-converted-space"> </span>"Jeon Do-yeon – Possible Love",</p>
+<p class="p2"><span class="Apple-converted-space"> </span>"Virginie Efira – All of a Sudden",</p>
+<p class="p2"><span class="Apple-converted-space"> </span>"Sandra Hüller – Rose",</p>
+<p class="p2"><span class="Apple-converted-space"> </span>"Renate Reinsve – Fjord",</p>
+<p class="p2"><span class="Apple-converted-space"> </span>"Léa Seydoux – Gentle Monster"</p>
+<p class="p2"><span class="Apple-converted-space"> </span>]</p>
+<p class="p2">},</p>
+<p class="p2">{</p>
+<p class="p2"><span class="Apple-converted-space"> </span>title: "Best Male Actor in a Motion Picture – Drama",</p>
+<p class="p2"><span class="Apple-converted-space"> </span>nominees: [</p>
+<p class="p2"><span class="Apple-converted-space"> </span>"Matt Damon – The Odyssey",</p>
+<p class="p2"><span class="Apple-converted-space"> </span>"Pedro Pascal – Behemoth!",</p>
+<p class="p2"><span class="Apple-converted-space"> </span>"Robert Pattinson – Primetime",</p>
+<p class="p2"><span class="Apple-converted-space"> </span>"Andrew Scott – Elsinore",</p>
+<p class="p2"><span class="Apple-converted-space"> </span>"Sebastian Stan – Fjord",</p>
+<p class="p2"><span class="Apple-converted-space"> </span>"John Turturro – The Only Living Pickpocket in New York"</p>
+<p class="p2"><span class="Apple-converted-space"> </span>]</p>
+<p class="p2">},</p>
+<p class="p2">{</p>
+<p class="p2"><span class="Apple-converted-space"> </span>title: "Best Female Actor in a Motion Picture – Musical or Comedy",</p>
+<p class="p2"><span class="Apple-converted-space"> </span>nominees: [</p>
+<p class="p2"><span class="Apple-converted-space"> </span>"Olivia Colman – Wicker",</p>
+<p class="p2"><span class="Apple-converted-space"> </span>"Hannah Einbinder – Teenage Sex and Death at Camp Miasma",</p>
+<p class="p2"><span class="Apple-converted-space"> </span>"Julianne Moore – The Debut",</p>
+<p class="p2"><span class="Apple-converted-space"> </span>"Inde Navarrette – Obsession",</p>
+<p class="p2"><span class="Apple-converted-space"> </span>"Olivia Wilde – The Invite",</p>
+<p class="p2"><span class="Apple-converted-space"> </span>"Zendaya – The Drama"</p>
+<p class="p2"><span class="Apple-converted-space"> </span>]</p>
+<p class="p2">},</p>
+<p class="p2">{</p>
+<p class="p2"><span class="Apple-converted-space"> </span>title: "Best Male Actor in a Motion Picture – Musical or Comedy",</p>
+<p class="p2"><span class="Apple-converted-space"> </span>nominees: [</p>
+<p class="p2"><span class="Apple-converted-space"> </span>"Yura Borisov – Artificial",</p>
+<p class="p2"><span class="Apple-converted-space"> </span>"Tom Cruise – Digger",</p>
+<p class="p2"><span class="Apple-converted-space"> </span>"Ryan Gosling – Project Hail Mary",</p>
+<p class="p2"><span class="Apple-converted-space"> </span>"Anthony Ippolito – I Play Rocky",</p>
+<p class="p2"><span class="Apple-converted-space"> </span>"John Malkovich – Wild Horse Nine",</p>
+<p class="p2"><span class="Apple-converted-space"> </span>"Seth Rogen – The Invite"</p>
+<p class="p2"><span class="Apple-converted-space"> </span>]</p>
+<p class="p2">},</p>
+<p class="p2">{</p>
+<p class="p2"><span class="Apple-converted-space"> </span>title: "Best Female Actor in a Supporting Role",</p>
+<p class="p2"><span class="Apple-converted-space"> </span>nominees: [</p>
+<p class="p2"><span class="Apple-converted-space"> </span>"Penélope Cruz – The Invite",</p>
+<p class="p2"><span class="Apple-converted-space"> </span>"Anne Hathaway – The Odyssey",</p>
+<p class="p2"><span class="Apple-converted-space"> </span>"Sandra Hüller – Fatherland",</p>
+<p class="p2"><span class="Apple-converted-space"> </span>"Samantha Morton – The Odyssey",</p>
+<p class="p2"><span class="Apple-converted-space"> </span>"Kate O'Flynn – Tender Loving Care",</p>
+<p class="p2"><span class="Apple-converted-space"> </span>"Tao Okamoto – All of a Sudden"</p>
+<p class="p2"><span class="Apple-converted-space"> </span>]</p>
+<p class="p2">},</p>
+<p class="p2">{</p>
+<p class="p2"><span class="Apple-converted-space"> </span>title: "Best Male Actor in a Supporting Role",</p>
+<p class="p2"><span class="Apple-converted-space"> </span>nominees: [</p>
+<p class="p2"><span class="Apple-converted-space"> </span>"Andrew Garfield – Artificial",</p>
+<p class="p2"><span class="Apple-converted-space"> </span>"Paul Giamatti – The Debut",</p>
+<p class="p2"><span class="Apple-converted-space"> </span>"Guitarricadelafuente – La Bola Negra",</p>
+<p class="p2"><span class="Apple-converted-space"> </span>"John Leguizamo – The Odyssey",</p>
+<p class="p2"><span class="Apple-converted-space"> </span>"Edward Norton – The Invite",</p>
+<p class="p2"><span class="Apple-converted-space"> </span>"Sam Rockwell – Wild Horse Nine"</p>
+<p class="p2"><span class="Apple-converted-space"> </span>]</p>
+<p class="p2">},</p>
+<p class="p2">{</p>
+<p class="p2"><span class="Apple-converted-space"> </span>title: "Best Director – Motion Picture",</p>
+<p class="p2"><span class="Apple-converted-space"> </span>nominees: [</p>
+<p class="p2"><span class="Apple-converted-space"> </span>"Javier Calvo and Javier Ambrossi – La Bola Negra",</p>
+<p class="p2"><span class="Apple-converted-space"> </span>"Jesse Eisenberg – The Debut",</p>
+<p class="p2"><span class="Apple-converted-space"> </span>"Alejandro G. Iñárritu – Digger",</p>
+<p class="p2"><span class="Apple-converted-space"> </span>"Martin McDonagh – Wild Horse Nine",</p>
+<p class="p2"><span class="Apple-converted-space"> </span>"Christopher Nolan – The Odyssey",</p>
+<p class="p2"><span class="Apple-converted-space"> </span>"Olivia Wilde – The Invite"</p>
+<p class="p2"><span class="Apple-converted-space"> </span>]</p>
+<p class="p2">},</p>
+<p class="p2">{</p>
+<p class="p2"><span class="Apple-converted-space"> </span>title: "Best Screenplay – Motion Picture",</p>
+<p class="p2"><span class="Apple-converted-space"> </span>nominees: [</p>
+<p class="p2"><span class="Apple-converted-space"> </span>"Javier Calvo, Javier Ambrossi and Alberto Conejero – La Bola Negra",</p>
+<p class="p2"><span class="Apple-converted-space"> </span>"Lee Chang-dong and Oh Jung-mi – Possible Love",</p>
+<p class="p2"><span class="Apple-converted-space"> </span>"Jesse Eisenberg – The Debut",</p>
+<p class="p2"><span class="Apple-converted-space"> </span>"Ryusuke Hamaguchi – All of a Sudden",</p>
+<p class="p2"><span class="Apple-converted-space"> </span>"Will McCormack and Rashida Jones – The Invite",</p>
+<p class="p2"><span class="Apple-converted-space"> </span>"Martin McDonagh – Wild Horse Nine"</p>
+<p class="p2"><span class="Apple-converted-space"> </span>]</p>
+<p class="p2">},</p>
+<p class="p2">{</p>
+<p class="p2"><span class="Apple-converted-space"> </span>title: "Best Original Score – Motion Picture",</p>
+<p class="p2"><span class="Apple-converted-space"> </span>nominees: [</p>
+<p class="p2"><span class="Apple-converted-space"> </span>"Damon Albarn – Artificial",</p>
+<p class="p2"><span class="Apple-converted-space"> </span>"The Behemoth! Collective – Behemoth!",</p>
+<p class="p2"><span class="Apple-converted-space"> </span>"Ludwig Göransson – The Odyssey",</p>
+<p class="p2"><span class="Apple-converted-space"> </span>"Daniel Pemberton – Project Hail Mary",</p>
+<p class="p2"><span class="Apple-converted-space"> </span>"Raül Refree – La Bola Negra",</p>
+<p class="p2"><span class="Apple-converted-space"> </span>"Hans Zimmer – Dune: Part Three"</p>
+<p class="p2"><span class="Apple-converted-space"> </span>]</p>
+<p class="p2">},</p>
+<p class="p2">{</p>
+<p class="p2"><span class="Apple-converted-space"> </span>title: "Best Original Song – Motion Picture",</p>
+<p class="p2"><span class="Apple-converted-space"> </span>nominees: [</p>
+<p class="p2"><span class="Apple-converted-space"> </span>"I Knew It, I Knew You – Toy Story 5",</p>
+<p class="p2"><span class="Apple-converted-space"> </span>"La Nieve – La Bola Negra",</p>
+<p class="p2"><span class="Apple-converted-space"> </span>"The Better Part of Bravery – Wildwood",</p>
+<p class="p2"><span class="Apple-converted-space"> </span>"This City May Have Chewed Me Up (But It Hasn't Spit Me Out) – The Debut",</p>
+<p class="p2"><span class="Apple-converted-space"> </span>"When I'm Home – The Odyssey",</p>
+<p class="p2"><span class="Apple-converted-space"> </span>"Your God Is Sleeping – Behemoth!"</p>
+<p class="p2"><span class="Apple-converted-space"> </span>]</p>
+<p class="p2">}</p>
+<p class="p2">];</p>
+<p class="p1"><br></p>
+<p class="p2">const ballot = document.getElementById("ballot");</p>
+<p class="p1"><br></p>
+<p class="p2">function renderBallot() {</p>
+<p class="p2"><span class="Apple-converted-space">  </span>categories.forEach((category, index) =&gt; {</p>
+<p class="p2"><span class="Apple-converted-space">    </span>if ([0, 2, 5, 11, 13].includes(index)) {</p>
+<p class="p2"><span class="Apple-converted-space">      </span>const heading = document.createElement("h2");</p>
+<p class="p2"><span class="Apple-converted-space">      </span>heading.className = "section-heading";</p>
+<p class="p2"><span class="Apple-converted-space">      </span>const labels = {</p>
+<p class="p2"><span class="Apple-converted-space">        </span>0: "Picture",</p>
+<p class="p2"><span class="Apple-converted-space">        </span>2: "Animation &amp; Box Office",</p>
+<p class="p2"><span class="Apple-converted-space">        </span>5: "Leading Performances",</p>
+<p class="p2"><span class="Apple-converted-space">        </span>11: "Creative Awards",</p>
+<p class="p2"><span class="Apple-converted-space">        </span>13: "Music"</p>
+<p class="p2"><span class="Apple-converted-space">      </span>};</p>
+<p class="p2"><span class="Apple-converted-space">      </span>heading.textContent = labels[index];</p>
+<p class="p2"><span class="Apple-converted-space">      </span>ballot.appendChild(heading);</p>
+<p class="p2"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><br></p>
+<p class="p2"><span class="Apple-converted-space">    </span>const section = document.createElement("section");</p>
+<p class="p2"><span class="Apple-converted-space">    </span>section.className = "category";</p>
+<p class="p1"><br></p>
+<p class="p2"><span class="Apple-converted-space">    </span>const number = document.createElement("span");</p>
+<p class="p2"><span class="Apple-converted-space">    </span>number.className = "category-number";</p>
+<p class="p2"><span class="Apple-converted-space">    </span>number.textContent = "CATEGORY " + String(index + 1).padStart(2, "0");</p>
+<p class="p1"><br></p>
+<p class="p2"><span class="Apple-converted-space">    </span>const title = document.createElement("h3");</p>
+<p class="p2"><span class="Apple-converted-space">    </span>title.textContent = category.title;</p>
+<p class="p1"><br></p>
+<p class="p2"><span class="Apple-converted-space">    </span>section.appendChild(number);</p>
+<p class="p2"><span class="Apple-converted-space">    </span>section.appendChild(title);</p>
+<p class="p1"><br></p>
+<p class="p2"><span class="Apple-converted-space">    </span>category.nominees.forEach((nominee, nomineeIndex) =&gt; {</p>
+<p class="p2"><span class="Apple-converted-space">      </span>const label = document.createElement("label");</p>
+<p class="p2"><span class="Apple-converted-space">      </span>label.className = "nominee";</p>
+<p class="p1"><br></p>
+<p class="p2"><span class="Apple-converted-space">      </span>const input = document.createElement("input");</p>
+<p class="p2"><span class="Apple-converted-space">      </span>input.type = "radio";</p>
+<p class="p2"><span class="Apple-converted-space">      </span>input.name = "category-" + index;</p>
+<p class="p2"><span class="Apple-converted-space">      </span>input.value = nominee;</p>
+<p class="p2"><span class="Apple-converted-space">      </span>input.addEventListener("change", updateProgress);</p>
+<p class="p1"><br></p>
+<p class="p2"><span class="Apple-converted-space">      </span>const span = document.createElement("span");</p>
+<p class="p2"><span class="Apple-converted-space">      </span>span.textContent = nominee;</p>
+<p class="p1"><br></p>
+<p class="p2"><span class="Apple-converted-space">      </span>label.appendChild(input);</p>
+<p class="p2"><span class="Apple-converted-space">      </span>label.appendChild(span);</p>
+<p class="p2"><span class="Apple-converted-space">      </span>section.appendChild(label);</p>
+<p class="p2"><span class="Apple-converted-space">    </span>});</p>
+<p class="p1"><br></p>
+<p class="p2"><span class="Apple-converted-space">    </span>ballot.appendChild(section);</p>
+<p class="p2"><span class="Apple-converted-space">  </span>});</p>
+<p class="p2">}</p>
+<p class="p1"><br></p>
+<p class="p2">function getPicks() {</p>
+<p class="p2"><span class="Apple-converted-space">  </span>return categories.map((category, index) =&gt; {</p>
+<p class="p2"><span class="Apple-converted-space">    </span>const selected = document.querySelector(</p>
+<p class="p2"><span class="Apple-converted-space">      </span>'input[name="category-' + index + '"]:checked'</p>
+<p class="p2"><span class="Apple-converted-space">    </span>);</p>
+<p class="p2"><span class="Apple-converted-space">    </span>return {</p>
+<p class="p2"><span class="Apple-converted-space">      </span>category: category.title,</p>
+<p class="p2"><span class="Apple-converted-space">      </span>nominee: selected ? selected.value : "No selection"</p>
+<p class="p2"><span class="Apple-converted-space">    </span>};</p>
+<p class="p2"><span class="Apple-converted-space">  </span>});</p>
+<p class="p2">}</p>
+<p class="p1"><br></p>
+<p class="p2">function updateProgress() {</p>
+<p class="p2"><span class="Apple-converted-space">  </span>const completed = getPicks().filter(</p>
+<p class="p2"><span class="Apple-converted-space">    </span>pick =&gt; pick.nominee !== "No selection"</p>
+<p class="p2"><span class="Apple-converted-space">  </span>).length;</p>
+<p class="p1"><br></p>
+<p class="p2"><span class="Apple-converted-space">  </span>document.getElementById("progress").style.width =</p>
+<p class="p2"><span class="Apple-converted-space">    </span>(completed / categories.length * 100) + "%";</p>
+<p class="p1"><br></p>
+<p class="p2"><span class="Apple-converted-space">  </span>document.getElementById("progressText").textContent =</p>
+<p class="p2"><span class="Apple-converted-space">    </span>completed + " of " + categories.length + " categories completed";</p>
+<p class="p2">}</p>
+<p class="p1"><br></p>
+<p class="p2">function downloadPDF() {</p>
+<p class="p2"><span class="Apple-converted-space">  </span>const message = document.getElementById("message");</p>
+<p class="p2"><span class="Apple-converted-space">  </span>const picks = getPicks();</p>
+<p class="p2"><span class="Apple-converted-space">  </span>const name = document.getElementById("participant").value.trim();</p>
+<p class="p1"><br></p>
+<p class="p2"><span class="Apple-converted-space">  </span>if (!window.jspdf || !window.jspdf.jsPDF) {</p>
+<p class="p2"><span class="Apple-converted-space">    </span>message.textContent =</p>
+<p class="p2"><span class="Apple-converted-space">      </span>"PDF library unavailable. Please check your internet connection and try again.";</p>
+<p class="p2"><span class="Apple-converted-space">    </span>return;</p>
+<p class="p2"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><br></p>
+<p class="p2"><span class="Apple-converted-space">  </span>const { jsPDF } = window.jspdf;</p>
+<p class="p2"><span class="Apple-converted-space">  </span>const doc = new jsPDF({ unit: "mm", format: "a4" });</p>
+<p class="p1"><br></p>
+<p class="p2"><span class="Apple-converted-space">  </span>const pageWidth = 210;</p>
+<p class="p2"><span class="Apple-converted-space">  </span>const margin = 18;</p>
+<p class="p2"><span class="Apple-converted-space">  </span>const contentWidth = pageWidth - margin * 2;</p>
+<p class="p2"><span class="Apple-converted-space">  </span>let y = 20;</p>
+<p class="p1"><br></p>
+<p class="p2"><span class="Apple-converted-space">  </span>function addHeader() {</p>
+<p class="p2"><span class="Apple-converted-space">    </span>doc.setTextColor(173, 139, 72);</p>
+<p class="p2"><span class="Apple-converted-space">    </span>doc.setFont("helvetica", "bold");</p>
+<p class="p2"><span class="Apple-converted-space">    </span>doc.setFontSize(9);</p>
+<p class="p2"><span class="Apple-converted-space">    </span>doc.text("THE 84TH ANNUAL AWARDS", pageWidth / 2, y, {</p>
+<p class="p2"><span class="Apple-converted-space">      </span>align: "center"</p>
+<p class="p2"><span class="Apple-converted-space">    </span>});</p>
+<p class="p1"><br></p>
+<p class="p2"><span class="Apple-converted-space">    </span>y += 11;</p>
+<p class="p2"><span class="Apple-converted-space">    </span>doc.setTextColor(41, 41, 35);</p>
+<p class="p2"><span class="Apple-converted-space">    </span>doc.setFont("times", "normal");</p>
+<p class="p2"><span class="Apple-converted-space">    </span>doc.setFontSize(24);</p>
+<p class="p2"><span class="Apple-converted-space">    </span>doc.text("Golden Globes 2027", pageWidth / 2, y, {</p>
+<p class="p2"><span class="Apple-converted-space">      </span>align: "center"</p>
+<p class="p2"><span class="Apple-converted-space">    </span>});</p>
+<p class="p1"><br></p>
+<p class="p2"><span class="Apple-converted-space">    </span>y += 7;</p>
+<p class="p2"><span class="Apple-converted-space">    </span>doc.setFont("helvetica", "normal");</p>
+<p class="p2"><span class="Apple-converted-space">    </span>doc.setFontSize(10);</p>
+<p class="p2"><span class="Apple-converted-space">    </span>doc.setTextColor(110, 110, 105);</p>
+<p class="p2"><span class="Apple-converted-space">    </span>doc.text("MY MOVIE PREDICTIONS", pageWidth / 2, y, {</p>
+<p class="p2"><span class="Apple-converted-space">      </span>align: "center"</p>
+<p class="p2"><span class="Apple-converted-space">    </span>});</p>
+<p class="p1"><br></p>
+<p class="p2"><span class="Apple-converted-space">    </span>y += 10;</p>
+<p class="p2"><span class="Apple-converted-space">    </span>doc.setDrawColor(220, 215, 204);</p>
+<p class="p2"><span class="Apple-converted-space">    </span>doc.line(margin, y, pageWidth - margin, y);</p>
+<p class="p2"><span class="Apple-converted-space">    </span>y += 9;</p>
+<p class="p1"><br></p>
+<p class="p2"><span class="Apple-converted-space">    </span>if (name) {</p>
+<p class="p2"><span class="Apple-converted-space">      </span>doc.setTextColor(41, 41, 35);</p>
+<p class="p2"><span class="Apple-converted-space">      </span>doc.setFontSize(10);</p>
+<p class="p2"><span class="Apple-converted-space">      </span>doc.text("Name: " + name, margin, y);</p>
+<p class="p2"><span class="Apple-converted-space">      </span>y += 9;</p>
+<p class="p2"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><br></p>
+<p class="p2"><span class="Apple-converted-space">  </span>function checkPage(requiredHeight) {</p>
+<p class="p2"><span class="Apple-converted-space">    </span>if (y + requiredHeight &gt; 278) {</p>
+<p class="p2"><span class="Apple-converted-space">      </span>doc.addPage();</p>
+<p class="p2"><span class="Apple-converted-space">      </span>y = 20;</p>
+<p class="p2"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><br></p>
+<p class="p2"><span class="Apple-converted-space">  </span>addHeader();</p>
+<p class="p1"><br></p>
+<p class="p2"><span class="Apple-converted-space">  </span>picks.forEach((pick, index) =&gt; {</p>
+<p class="p2"><span class="Apple-converted-space">    </span>const categoryLines = doc.splitTextToSize(</p>
+<p class="p2"><span class="Apple-converted-space">      </span>(index + 1) + ". " + pick.category,</p>
+<p class="p2"><span class="Apple-converted-space">      </span>contentWidth</p>
+<p class="p2"><span class="Apple-converted-space">    </span>);</p>
+<p class="p1"><br></p>
+<p class="p2"><span class="Apple-converted-space">    </span>const nomineeLines = doc.splitTextToSize(</p>
+<p class="p2"><span class="Apple-converted-space">      </span>"Prediction: " + pick.nominee,</p>
+<p class="p2"><span class="Apple-converted-space">      </span>contentWidth - 3</p>
+<p class="p2"><span class="Apple-converted-space">    </span>);</p>
+<p class="p1"><br></p>
+<p class="p2"><span class="Apple-converted-space">    </span>const requiredHeight =</p>
+<p class="p2"><span class="Apple-converted-space">      </span>categoryLines.length * 5 + nomineeLines.length * 5 + 9;</p>
+<p class="p1"><br></p>
+<p class="p2"><span class="Apple-converted-space">    </span>checkPage(requiredHeight);</p>
+<p class="p1"><br></p>
+<p class="p2"><span class="Apple-converted-space">    </span>doc.setFont("helvetica", "bold");</p>
+<p class="p2"><span class="Apple-converted-space">    </span>doc.setFontSize(10);</p>
+<p class="p2"><span class="Apple-converted-space">    </span>doc.setTextColor(41, 41, 35);</p>
+<p class="p2"><span class="Apple-converted-space">    </span>doc.text(categoryLines, margin, y);</p>
+<p class="p2"><span class="Apple-converted-space">    </span>y += categoryLines.length * 5 + 2;</p>
+<p class="p1"><br></p>
+<p class="p2"><span class="Apple-converted-space">    </span>doc.setFont("helvetica", "normal");</p>
+<p class="p2"><span class="Apple-converted-space">    </span>doc.setFontSize(9);</p>
+<p class="p2"><span class="Apple-converted-space">    </span>doc.setTextColor(105, 105, 98);</p>
+<p class="p2"><span class="Apple-converted-space">    </span>doc.text(nomineeLines, margin + 3, y);</p>
+<p class="p2"><span class="Apple-converted-space">    </span>y += nomineeLines.length * 5 + 5;</p>
+<p class="p1"><br></p>
+<p class="p2"><span class="Apple-converted-space">    </span>doc.setDrawColor(235, 232, 224);</p>
+<p class="p2"><span class="Apple-converted-space">    </span>doc.line(margin, y - 2, pageWidth - margin, y - 2);</p>
+<p class="p2"><span class="Apple-converted-space">    </span>y += 3;</p>
+<p class="p2"><span class="Apple-converted-space">  </span>});</p>
+<p class="p1"><br></p>
+<p class="p2"><span class="Apple-converted-space">  </span>checkPage(15);</p>
+<p class="p2"><span class="Apple-converted-space">  </span>y += 5;</p>
+<p class="p2"><span class="Apple-converted-space">  </span>doc.setFont("helvetica", "italic");</p>
+<p class="p2"><span class="Apple-converted-space">  </span>doc.setFontSize(8);</p>
+<p class="p2"><span class="Apple-converted-space">  </span>doc.setTextColor(130, 125, 115);</p>
+<p class="p2"><span class="Apple-converted-space">  </span>doc.text(</p>
+<p class="p2"><span class="Apple-converted-space">    </span>"Golden Globes 2027 · January 10, 2027 · Independent fan-made ballot",</p>
+<p class="p2"><span class="Apple-converted-space">    </span>pageWidth / 2,</p>
+<p class="p2"><span class="Apple-converted-space">    </span>y,</p>
+<p class="p2"><span class="Apple-converted-space">    </span>{ align: "center" }</p>
+<p class="p2"><span class="Apple-converted-space">  </span>);</p>
+<p class="p1"><br></p>
+<p class="p2"><span class="Apple-converted-space">  </span>const safeName = name</p>
+<p class="p2"><span class="Apple-converted-space">    </span>? name.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "")</p>
+<p class="p2"><span class="Apple-converted-space">    </span>: "predictions";</p>
+<p class="p1"><br></p>
+<p class="p2"><span class="Apple-converted-space">  </span>doc.save("golden-globes-2027-" + (safeName || "predictions") + ".pdf");</p>
+<p class="p1"><br></p>
+<p class="p2"><span class="Apple-converted-space">  </span>message.textContent = "Your PDF has been generated!";</p>
+<p class="p2">}</p>
+<p class="p1"><br></p>
+<p class="p2">document.getElementById("downloadButton").addEventListener(</p>
+<p class="p2"><span class="Apple-converted-space">  </span>"click", downloadPDF</p>
+<p class="p2">);</p>
+<p class="p1"><br></p>
+<p class="p2">renderBallot();</p>
+<p class="p2">updateProgress();</p>
+<p class="p2">&lt;/script&gt;</p>
+<p class="p2">&lt;/body&gt;</p>
+<p class="p2">&lt;/html&gt;</p>
+</body>
+</html>
