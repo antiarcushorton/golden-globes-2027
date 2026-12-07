@@ -1160,7 +1160,7 @@ main {
 
 </style>
 
-<style>\n
+<style>
 #downloadStoryButton {
   display: block;
   margin: 14px auto 0;
@@ -1173,7 +1173,53 @@ main {
   background: #f3ecde;
   transform: none;
 }
-\n</style>\n</head>
+
+/* Clean, centered download buttons */
+
+.download-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.download-card #downloadButton,
+.download-card #downloadStoryButton {
+  display: block;
+  width: min(100%, 290px);
+  min-width: 0;
+  margin: 0 auto;
+  box-sizing: border-box;
+  text-align: center;
+}
+
+.download-card #downloadStoryButton {
+  background: transparent;
+  color: #75582f;
+  border: 1px solid #c4a467;
+}
+
+.download-card #downloadStoryButton:hover {
+  background: #f3ecde;
+  transform: none;
+}
+
+@media (max-width: 600px) {
+  .download-card {
+    width: 100%;
+    gap: 12px;
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  .download-card #downloadButton,
+  .download-card #downloadStoryButton {
+    width: min(100%, 290px);
+    margin: 0 auto;
+  }
+}
+
+</style></head>
 
 
 
