@@ -1160,7 +1160,20 @@ main {
 
 </style>
 
-</head>
+<style>\n
+#downloadStoryButton {
+  display: block;
+  margin: 14px auto 0;
+  background: transparent;
+  color: #75582f;
+  border: 1px solid #c4a467;
+}
+
+#downloadStoryButton:hover {
+  background: #f3ecde;
+  transform: none;
+}
+\n</style>\n</head>
 
 
 
@@ -1251,6 +1264,8 @@ main {
 
 
     <button id="downloadButton" type="button">Download My Predictions PDF</button>
+<button id="downloadStoryButton" type="button">Generate Image</button>
+
 
 
     <div id="message" role="status" aria-live="polite"></div>
@@ -2371,6 +2386,197 @@ document.getElementById("downloadButton").addEventListener(
 
 
 
+
+
+
+
+
+function downloadStoryImage() {
+  const picks = getPicks();
+  const name = document.getElementById("participant").value.trim();
+  const message = document.getElementById("message");
+
+  if (picks.length !== 15 ||
+      picks.some(p => p.nominee === "No selection")) {
+    message.textContent = "Please complete all 15 categories first.";
+    return;
+  }
+
+  const canvas = document.createElement("canvas");
+  canvas.width = 1080;
+  canvas.height = 1920;
+
+  const ctx = canvas.getContext("2d");
+
+  ctx.fillStyle = "#211b20";
+  ctx.fillRect(0, 0, 1080, 1920);
+
+  // Header
+  ctx.textAlign = "center";
+  ctx.fillStyle = "#d8b875";
+  ctx.font = "bold 25px Arial";
+  ctx.fillText("GOLDEN GLOBES", 540, 145);
+
+  ctx.fillStyle = "#f7f0e5";
+  ctx.font = "normal 86px Georgia";
+  ctx.fillText("2027", 540, 250);
+
+  ctx.fillStyle = "#d8b875";
+  ctx.fillRect(420, 290, 240, 3);
+
+  ctx.font = "bold 20px Arial";
+  ctx.fillText("MY PREDICTIONS", 540, 345);
+
+  ctx.fillStyle = "#f7f0e5";
+  ctx.font = "normal 30px Georgia";
+  ctx.fillText(name || "MY BALLOT", 540, 410);
+
+  function wrap(text, maxWidth) {
+    const words = text.split(/\s+/);
+    const lines = [];
+    let line = "";
+
+    for (const word of words) {
+      const test = line ? line + " " + word : word;
+
+      if (ctx.measureText(test).width > maxWidth && line) {
+        lines.push(line);
+        line = word;
+      } else {
+        line = test;
+      }
+    }
+
+    if (line) lines.push(line);
+    return lines;
+  }
+
+  // Larger typography
+  let categorySize = 22;
+  let nomineeSize = 34;
+  let categoryHeight = 28;
+  let nomineeHeight = 42;
+  let rowGap = 19;
+
+  function prepareRows() {
+    return picks.map((pick, index) => {
+      ctx.font = "bold " + categorySize + "px Arial";
+      const categoryLines = wrap(
+        pick.category.toUpperCase(), 900
+      );
+
+      ctx.font = nomineeSize + "px Georgia";
+      const nomineeLines = wrap(pick.nominee, 900);
+
+      return { index, categoryLines, nomineeLines };
+    });
+  }
+
+  let rows = prepareRows();
+
+  function totalHeight() {
+    return rows.reduce((sum, row) =>
+      sum +
+      row.categoryLines.length * categoryHeight +
+      7 +
+      row.nomineeLines.length * nomineeHeight +
+      rowGap, 0
+    );
+  }
+
+  // Expand to use the available vertical space
+  const available = 1320;
+  const scale = Math.min(1.45, available / totalHeight());
+
+  categorySize *= scale;
+  nomineeSize *= scale;
+  categoryHeight *= scale;
+  nomineeHeight *= scale;
+  rowGap *= scale;
+
+  rows = prepareRows();
+
+  // Draw predictions
+  let y = 465;
+  ctx.textAlign = "left";
+
+  rows.forEach(row => {
+    ctx.fillStyle = "#d8b875";
+    ctx.font = "bold " + categorySize + "px Arial";
+
+    ctx.fillText(
+      String(row.index + 1).padStart(2, "0"),
+      65, y + categoryHeight
+    );
+
+    row.categoryLines.forEach((line, i) => {
+      ctx.fillText(
+        line, 115, y + categoryHeight * (i + 1)
+      );
+    });
+
+    y += row.categoryLines.length * categoryHeight + 7;
+
+    ctx.fillStyle = "#f7f0e5";
+    ctx.font = nomineeSize + "px Georgia";
+
+    row.nomineeLines.forEach((line, i) => {
+      ctx.fillText(
+        line, 115, y + nomineeHeight * (i + 1)
+      );
+    });
+
+    y += row.nomineeLines.length * nomineeHeight + rowGap;
+
+    ctx.fillStyle = "#51434a";
+    ctx.fillRect(65, y - rowGap / 2, 950, 1);
+  });
+
+  // Footer
+  ctx.textAlign = "center";
+  ctx.fillStyle = "#d8b875";
+  ctx.fillRect(420, 1780, 240, 3);
+
+  ctx.fillStyle = "#c9bdbf";
+  ctx.font = "18px Arial";
+  ctx.fillText("GOLDEN GLOBES 2027", 540, 1820);
+
+  ctx.fillStyle = "#a99ca0";
+  ctx.font = "14px Arial";
+  ctx.fillText(
+    "INDEPENDENT FAN-MADE PREDICTIONS", 540, 1850
+  );
+
+  const safeName = name
+    ? name.toLowerCase().replace(/[^a-z0-9]+/g, "-")
+    : "predictions";
+
+  canvas.toBlob(blob => {
+    if (!blob) {
+      message.textContent = "Image generation failed. Please try again.";
+      return;
+    }
+
+    const url = URL.createObjectURL(blob);
+    const link = document.createElement("a");
+
+    link.href = url;
+    link.download =
+      "golden-globes-2027-" + safeName + ".png";
+
+    document.body.appendChild(link);
+    link.click();
+    link.remove();
+
+    setTimeout(() => URL.revokeObjectURL(url), 5000);
+
+    message.textContent = "Your image is ready!";
+  }, "image/png");
+}
+
+document.getElementById("downloadStoryButton").addEventListener(
+  "click", downloadStoryImage
+);
 
 
 
